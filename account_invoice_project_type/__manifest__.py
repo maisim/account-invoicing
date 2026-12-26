@@ -1,0 +1,21 @@
+# Copyright 2026 Odoo Community Association (OCA)
+# License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
+
+{
+    "name": "Account Invoice Project Type",
+    "summary": "Carry project types from quotations to invoices",
+    "version": "16.0.1.0.0",
+    "category": "Accounting",
+    "website": "https://github.com/OCA/account-invoicing",
+    "author": "Odoo Community Association (OCA)",
+    "license": "AGPL-3",
+    "application": False,
+    "installable": True,
+    "depends": [
+        "account",
+        "sale_crm_project_type",
+    ],
+    "data": [
+        "views/account_move_views.xml",
+    ],
+}
